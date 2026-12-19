@@ -1,5 +1,6 @@
 arr = [40,6,8,9,37,99,0]
 len = arr.length
+console.log(arr);
 console.log(len);
 let i = 0;
 let max = arr[0];
