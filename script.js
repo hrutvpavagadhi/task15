@@ -1,6 +1,6 @@
 arr = [40,6,8,9,37,99,0]
 let i = 0
-
+console.log(arr)
 function maximum(a){
     max = arr[0];
     for(i;i < a.length;i++){
